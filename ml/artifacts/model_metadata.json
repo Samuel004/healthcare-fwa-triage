@@ -1,0 +1,73 @@
+{
+  "feature_names": [
+    "total_claims",
+    "unique_beneficiaries",
+    "unique_attending_physicians",
+    "total_reimbursed",
+    "avg_claim_reimbursed",
+    "max_claim_reimbursed",
+    "std_claim_reimbursed",
+    "inpatient_claim_count",
+    "inpatient_ratio",
+    "avg_claim_duration",
+    "avg_inpatient_los",
+    "avg_diag_codes_per_claim",
+    "avg_proc_codes_per_claim",
+    "pct_claims_with_procedure",
+    "pct_same_attending_operating",
+    "duplicate_claim_rate",
+    "pct_deceased_bene_claims",
+    "avg_patient_age",
+    "avg_chronic_cond_count",
+    "pct_renal_disease",
+    "claims_per_bene",
+    "reimbursed_per_bene",
+    "claims_per_attending_physician",
+    "deductible_to_reimbursed_ratio"
+  ],
+  "feature_medians": {
+    "total_claims": 31.0,
+    "unique_beneficiaries": 25.0,
+    "unique_attending_physicians": 6.0,
+    "total_reimbursed": 19805.0,
+    "avg_claim_reimbursed": 356.0851063829787,
+    "max_claim_reimbursed": 3300.0,
+    "std_claim_reimbursed": 674.2516092698824,
+    "inpatient_claim_count": 0.0,
+    "inpatient_ratio": 0.0,
+    "avg_claim_duration": 2.586206896551724,
+    "avg_inpatient_los": 0.0,
+    "avg_diag_codes_per_claim": 2.814550264550265,
+    "avg_proc_codes_per_claim": 0.0,
+    "pct_claims_with_procedure": 0.0,
+    "pct_same_attending_operating": 0.1086837207082518,
+    "duplicate_claim_rate": 0.0,
+    "pct_deceased_bene_claims": 0.0,
+    "avg_patient_age": 73.3879252164673,
+    "avg_chronic_cond_count": 4.511220893643801,
+    "pct_renal_disease": 0.18826522975602455,
+    "claims_per_bene": 1.098783882783883,
+    "reimbursed_per_bene": 543.2825040128412,
+    "claims_per_attending_physician": 3.0,
+    "deductible_to_reimbursed_ratio": 0.01583532267447692
+  },
+  "metrics": {
+    "baseline": {
+      "cv_pr_auc_mean": 0.6739073439978363,
+      "cv_pr_auc_std": 0.020640884647609978,
+      "test_pr_auc": 0.7592813711477608,
+      "test_roc_auc": 0.9608300279569242,
+      "test_precision_at_0.5": 0.40444444444444444,
+      "test_recall_at_0.5": 0.900990099009901
+    },
+    "xgboost": {
+      "cv_pr_auc_mean": 0.691537608917376,
+      "test_pr_auc": 0.7444557519043937,
+      "test_roc_auc": 0.9639991522087988,
+      "test_precision_at_0.5": 0.7837837837837838,
+      "test_recall_at_0.5": 0.5742574257425742,
+      "brier_raw": 0.06277516484260559,
+      "brier_calibrated": 0.0422528994536951
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# Python & virtual environments
+fwa/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw dataset CSVs (too large for Git; keep ml/artifacts/ for deployment!)
+ml/data/raw/*.csv
+ml/data/processed/*.csv
+
+# Node & Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# OS & editor files
+.DS_Store
+Thumbs.db
