@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { ShieldCheck, SlidersHorizontal, Table2, AlertCircle } from "lucide-react";
-import { fetchMetrics, fetchProviders } from "./api/client";
+import { API_BASE, fetchMetrics, fetchProviders } from "./api/client";
 import KpiStrip from "./components/KpiStrip";
 import TriageTable from "./components/TriageTable";
 import ProviderDrawer from "./components/ProviderDrawer";
@@ -110,8 +110,8 @@ export default function App() {
           <div className="flex items-center gap-3 rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-3 text-sm text-rose-200">
             <AlertCircle className="h-5 w-5 shrink-0 text-rose-400" />
             <span>
-              <strong>Backend Connection Error:</strong> {error} (Make sure FastAPI is running on{" "}
-              <code>127.0.0.1:8000</code>)
+              <strong>Backend Connection Error:</strong> {error} (API:{" "}
+              <code>{API_BASE}</code>)
             </span>
           </div>
         )}

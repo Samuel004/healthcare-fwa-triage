@@ -39,7 +39,7 @@ app = FastAPI(
 # Allow React dev server + optional production frontend URL from env
 default_origins = ["http://localhost:5173", "http://127.0.0.1:5173"]
 extra_origins = [
-    o.strip() for o in os.getenv("ALLOWED_ORIGINS", "").split(",") if o.strip()
+    o.strip().rstrip("/") for o in os.getenv("ALLOWED_ORIGINS", "").split(",") if o.strip()
 ]
 
 app.add_middleware(
@@ -52,6 +52,15 @@ app.add_middleware(
 
 def get_service(request: Request) -> FwaModelService:
     return request.app.state.service
+
+
+@app.get("/")
+def root():
+    return {
+        "service": "Healthcare Claims FWA Triage API",
+        "health": "/health",
+        "docs": "/docs",
+    }
 
 
 @app.get("/health")
